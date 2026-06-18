@@ -1,0 +1,37 @@
+# -------------------------
+# Global OS / Editor files
+# -------------------------
+.DS_Store
+Thumbs.db
+*.log
+*.suo
+*.user
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# -------------------------
+# Environment files
+# -------------------------
+.env*
+!.env.example
+
+# -------------------------
+# Angular / Node.js ignores
+# -------------------------
+node_modules/
+dist/
+build/
+coverage/
+
+# -------------------------
+# .NET / Visual Studio ignores
+# -------------------------
+bin/
+obj/
+.vs/
+*.dbmdl
+*.bak
+*.ldf
+*.ndf
